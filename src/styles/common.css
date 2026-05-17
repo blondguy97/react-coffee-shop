@@ -1,0 +1,24 @@
+:root {
+  --textColor: #000;
+}
+
+body {
+  font-family: "Merienda", sans-serif;
+  color: var(--textColor);
+  font-weight: 400;
+}
+
+.container {
+  max-width: 830px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.big-container {
+  max-width: 1170px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+
+

@@ -1,0 +1,12 @@
+.beans-decor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.beans-decor__line {
+  height: 1px;  
+  width: 60px;
+  background-color: var(--textColor);
+}
