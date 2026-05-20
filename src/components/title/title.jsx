@@ -5,7 +5,7 @@ import "./title.css";
 class Title extends Component {
   render() {
     return (
-      <h2 className={`title ${this.props.className ? this.props.className : ""}
+      <h2 style={this.props.style} className={`title ${this.props.className ? this.props.className : ""}
       ${this.props.big ? 'title-big' : ""}`}>
         {this.props.children}
       </h2>

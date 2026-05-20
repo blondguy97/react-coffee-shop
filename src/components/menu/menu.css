@@ -3,8 +3,12 @@
   align-items: center;
   gap: 40px;
 }
-.menu__item {
+
+
+.menu__link {
+  color: inherit;
 }
+
 .menu__item_decor {
   position: relative;
   padding-left: 31px;
@@ -13,16 +17,61 @@
 .menu__item_decor::before {
   content: "";
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: contain;
   position: absolute;
   bottom: 0;
   left: 0;
-  background-image: url("../../images/icons/menu-item-decor.svg");
   width: 35px;
   height: 35px;
 }
+
+.menu__item_decor_black::before {
+  background-image: url("../../images/icons/menu-item-decor.svg");
+}
+
+.menu__item_decor_white::before {
+  background-image: url("../../images/icons/menu-item-decor_white.svg");
+}
+
 .menu__link {
   font-weight: 400;
   font-size: 12px;
-  color: #fff;
+}
+
+
+@media(max-width: 1200px) {}
+
+@media(max-width: 767px) {
+  .menu__item_decor::before {
+    width: 25px;
+    height: 25px;
+    bottom: 5px;
+  }
+
+  .menu {
+    gap: 30px;
+  }
+
+
+
+  .menu__item_decor {
+    padding-left: 22px;
+  }
+}
+
+@media(max-width: 576px) {
+  .menu {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .menu__item_decor {
+    padding-left: 18px;
+  }
+
+  .menu__item_decor::before {
+    width: 20px;
+    height: 20px;
+    bottom: 5px;
+  }
 }

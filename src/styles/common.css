@@ -2,10 +2,16 @@
   --textColor: #000;
 }
 
+body,
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Merienda", sans-serif;
   color: var(--textColor);
   font-weight: 400;
+  font-size: 14px;
 }
 
 .container {
@@ -19,6 +25,3 @@ body {
   margin: 0 auto;
   padding: 0 15px;
 }
-
-
-

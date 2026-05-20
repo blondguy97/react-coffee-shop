@@ -1,16 +1,36 @@
 import { Component } from "react";
-import "./main-page.css";
 import Menu from "../menu/menu";
 import Title from "../title/title";
+import Card from "../card/card";
 import BeansDecor from "../beans-decor/beans-decor";
+import Footer from "../footer/footer";
+
+import "./main-page.css";
 
 class MainPage extends Component {
   render() {
+    const cards = this.props.coffeeCards
+      .filter(function (best) {
+        return best.price > 10;
+      })
+      .map(function (card) {
+        return (
+          <Card
+            className="our-best__card"
+            image={card.image}
+            title={card.title}
+            country={card.country}
+            price={card.price}
+            key={card.id}
+          ></Card>
+        );
+      });
+
     return (
       <>
-        <section className="top-section">
+        <header className="top-section">
           <div className="big-container">
-            <Menu className="top-section__menu"></Menu>
+            <Menu color="white" className="top-section__menu"></Menu>
             <div className="top-section__wrapper">
               <Title className="top-section__title" big>
                 Everything You Love About Coffee
@@ -24,14 +44,14 @@ class MainPage extends Component {
                   We makes every day full of energy and taste
                 </div>
                 <div className="top-section__text">Want to try our beans?</div>
-                <a className="top-section__btn" href="#">
-                  More
-                </a>
               </div>
+              <a className="top-section__btn" href="#about-us">
+                More
+              </a>
             </div>
           </div>
-        </section>
-        <section className="about-us">
+        </header>
+        <section id="about-us" className="about-us">
           <div className="container">
             <Title className="about-us__title">About Us</Title>
             <BeansDecor className="about-us__decor"></BeansDecor>
@@ -56,6 +76,14 @@ class MainPage extends Component {
             </div>
           </div>
         </section>
+        <section className="our-best">
+          <div className="container">
+            <Title className="our-best__title">Our best</Title>
+
+            <div className="our-best__wrapper">{cards}</div>
+          </div>
+        </section>
+        <Footer></Footer>
       </>
     );
   }

@@ -1,0 +1,43 @@
+.card {
+  border-radius: 8px;
+  padding: 22px;
+  width: 220px;
+  display: flex;
+  text-align: right;
+  flex-direction: column;
+}
+
+.card__image {
+  margin-bottom: 14px;
+  height: 130px;
+  object-fit: contain;
+  text-align: center;
+}
+
+.card__country,
+.card__title {
+  margin-bottom: 10px;
+}
+
+.card__price {
+  font-weight: 700;
+  margin-top: auto;
+}
+
+
+@media(max-width: 1200px) {}
+
+@media(max-width: 767px) {
+
+  .card {
+    width: 100%;
+    padding: 18px;
+  }
+
+  .card__image {
+    object-fit: cover;
+  }
+
+}
+
+@media(max-width: 576px) {}

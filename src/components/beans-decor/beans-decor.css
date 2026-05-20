@@ -6,7 +6,32 @@
 }
 
 .beans-decor__line {
-  height: 1px;  
+  height: 1px;
   width: 60px;
   background-color: var(--textColor);
+}
+
+
+@media(max-width: 1200px) {
+  .beans-decor {
+    gap: 20px;
+
+    img {
+      width: 30px;
+    }
+  }
+}
+
+@media(max-width: 767px) {}
+
+@media(max-width: 576px) {
+
+
+  .beans-decor {
+    gap: 15px;
+
+    img {
+      width: 25px;
+    }
+  }
 }
