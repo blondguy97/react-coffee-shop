@@ -2,6 +2,7 @@
   "name": "coffee-shop",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://yakov-portfolio.ru/portfolio/javaScript/coffee-shop/",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",

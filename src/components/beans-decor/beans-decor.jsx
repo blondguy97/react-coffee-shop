@@ -22,7 +22,10 @@ class BeansDecor extends Component {
         ></div>
       </div>
     );
+
   }
 }
 
 export default BeansDecor;
+
+ 
